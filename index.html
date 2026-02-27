@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Amazon Listing Simulator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              amazon: {
+                dark: '#131921',
+                light: '#232F3E',
+                orange: '#F90',
+                yellow: '#FFD814',
+                link: '#007185',
+                price: '#B12704',
+                text: '#0F1111'
+              }
+            },
+            fontFamily: {
+              amazon: ['Arial', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-gray-100 font-amazon text-amazon-text overflow-hidden h-screen">
+    <div id="root" class="h-full"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

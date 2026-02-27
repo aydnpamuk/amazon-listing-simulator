@@ -1,0 +1,5 @@
+{
+  "name": "Amazon Listing Simulator",
+  "description": "Simulate and edit an Amazon product listing, featuring AI-powered image editing using Gemini 3.1 Pro Image.",
+  "requestFramePermissions": []
+}
